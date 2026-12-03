@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Attendly</string>
+    <string name="app_tagline">Every class counts.</string>
+    <string name="widget_description">Track your 75% attendance target and today\'s classes offline.</string>
+</resources>
